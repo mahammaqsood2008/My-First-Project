@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Portfolio</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        .container {
+            padding: 10px;
+            margin: auto;
+            border-radius: 15px;
+            background-color: rgb(16, 17, 16);
+            color: azure;
+            overflow: hidden;
+        }
+
+        nav {
+            display: flex;
+            padding: 15px 25px;
+            justify-content: space-between;
+            align-items: center;
+            color: aliceblue;
+            font-size: smaller;
+            gap: 30px;
+            border-radius: 10px;
+            background-color: #1e293b;
+            justify-content: center;
+        }
+        nav h3 {
+            color: #38bdf8;
+            margin: 0;
+        }
+
+        nav div {
+            display: flex;
+            gap: 35px:
+        }
+        nav div a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 20px;
+            gap: 40px;
+            margin-right: 40px;
+        }
+
+
+
+        .profile {
+            display: flex;
+
+            align-items: center;
+            border-radius: 15px;
+            padding: 15px;
+            font-size: 10px;
+            color: bisque;
+            text-align: center;
+            justify-content: center;
+            background-color: #1e293b;
+            height: 200px;
+            margin: 20px:;
+            gap: 2px;
+        }
+
+        .profile h1 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .profile p {
+            font-size: 20px;
+        }
+        .profile-image{
+            border-radius: 50px;
+            object-fit: cover;
+            height: 150px;
+            width: 150px;
+            im
+        }
+
+        .profile button {
+            padding: 20px;
+            margin-top: -10px;
+            border-radius: 10px;
+            background-color: #46b3e6;
+            color: #ffffff;
+
+        }
+
+        fieldset {
+            background-color: black;
+        }
+
+        .section {
+            background: white;
+            border-radius: 12px;
+            margin: 16px;
+            box-shadow: 4px 10px #0002;
+            overflow: hidden;
+        }
+
+        .section h2 {
+            padding: 10px 15px;
+            color: #ffffff;
+            background-color: #10172f;
+            margin: 0;
+
+        }
+
+        .section h3 {
+            padding: 10px 15px;
+            color: #ffffff;
+            background-color: #10172f;
+            margin: 0;
+        }
+
+        .content {
+            padding: 18px;
+            font-size: 14px;
+            line-height: 1.6;
+            border-left: 4px solid #4ab2df;
+            margin-left: 8px;
+            padding-left: 20px;
+            border-radius: 10px;
+        }
+
+        .Skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 100px;
+            margin-left: 8px;
+            padding-left: 20px;
+            border-radius: 10px;
+        }
+
+        .Qualifications {
+            border-left: 5px solid #4ab2df;
+            margin-left: 8px;
+            padding-left: 18px background-color: #4ab2df;
+            border-radius: 10px;
+        }
+
+        .Contact {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            box-shadow: #1e293b;
+            padding: 15px 10px;
+            margin: 0;
+            border-radius: 4px 4px 0 0;
+
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .Contact {
+            grid-template-columns: 1fr;
+            background-color: #e9ecef;
+        }
+
+        .section-tittle {
+            background-color: #12213a;
+            color: white;
+            padding: 15px 10px;
+            font-size: 20px;
+            border-radius: 10px;
+                 box-shadow: 4px 10px #0002;
+
+        }
+
+        .Projects-card {
+            display: block;
+            padding:  20px;
+            background: #ffffff;
+            margin-left; 15px;
+            border: 1px solid #dce5ef;
+             box-shadow: 4px 10px #0002;
+            border-leftL: 5px solid #4aa9d8
+        }
+        .Projects-card h3{
+            color:#172544;
+            margin-bottom: 10px;
+           
+        }
+        .Projects-card p{
+             color:#555;
+            margin-bottom: 15px;
+        }
+        .Projects-skills{
+            gap: 10px;
+            padding: 6px 15px;
+            border-radius: 2opx;
+            box-shadow: none;
+            background: transparent;
+
+        }
+        .Projects-skills .Skills{
+            display: inline-block;
+                padding: 6px 15px;
+                 border-radius: 2opx;
+            box-shadow: 3px 8px rgba(0,0,0.15);
+            background: #e1f2fc;
+            color:#17689c;
+        }
+        #Qualifications {
+            background-color: #1e293b;
+            padding: 4px;
+            margin-left: 8px;
+            height: auto;
+            gap: 30px;
+        }
+        footer{
+            background: #10172f;
+            color: #e9ecef;
+            text-align: center;
+            padding: 12px;
+            font-size: 20px;
+        }
+        .section{
+            width: 100%;
+            box-sizing: border-box;
+            margin-left: 0;
+        }
+        @media(max-width:600px){
+            .profile button{
+                margin-top: 5px;
+                padding: 10px;
+                font-size: 10px;
+            }
+            .profile-image{
+                width: 90px;
+                height: 90px;
+            }
+            nav{
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 8;
+                padding: 10px;
+            }
+        nav div{
+            display: flex;
+            flex-wrap: wrap; 
+            justify-content: center;
+            gap: 8px;
+
+        }
+        nav div a{
+            font-size: 12px;
+            padding: 3px 5px;
+            margin: 0;
+        }
+    }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <nav>
+            <div>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#qualification">Qualification</a>
+                <a href="#project">Project</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </div>
+    <br>
+    <fieldset>
+        <div class="profile" id="home">
+            <img src="./logo.jpg"class="profile-image">
+            <div>
+                <h2>MAHAM MAQSOOD</h2>
+                <P>Computer Science Student</P>
+                s <div class="button">
+                    <button>
+                        Downloard Cv
+                    </button>
+                </div>
+            </div>
+    </fieldset>
+    </div>
+    <div class="section" id=about>
+        <h3>About Me</h3>
+        <div class="content">
+            <p>Hello I am Maham maqsood. I have recently completed my Intermediate and my goal is to pursue BSCS at
+                University Of Karachi. Excited to share my journey with you</p>
+        </div>
+    </div>
+    <div class="section" id="Skills">
+        <h2>skills</h2>
+        <ul>
+            <div class="content">
+                <li><span class="Skills">HTML</span></li>
+                <li><span class="Skills">CSS</span></li>
+                <li><span class="Skills">MS WORD</span></li>
+                <li><span class="Skills">MS EXCEL</span></li>
+                <li><span class="Skills">POWER POINT</span></li>
+        </ul>
+    </div>
+    </div>
+    <div class="section" id="Qualification">
+        <h2>Qualifications</h2>
+
+        <div class="Content">
+            <div class=" Qualifications">
+                <ul style="list-style-type: circle">
+                    <li>
+                        <p><b>Doing BSCS(Computer Science) at University Of Karachi</b></p>
+                    </li>
+                    <li>
+                        <p><b>Completed Intermediate at Shaheed-e-Millat Govt Degree Girls College</b></p>
+                    </li>
+                    <li>
+                        <p><b>Completed Matriculation at Metro-Politan School</b></p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="Projects" id="Projects">
+        <h2 class="section-tittle">Projects</h2>
+        <div class="Projects-card">
+            <h3>Registration Form</h3>
+            <p>A simple and user-friendly student Registration Forms design using HTML to collect and organize student infoemation</p>
+            <div class="Projects-skills">
+                <span class="Skills">HTML</span>
+                <span class="Skills">Forms</span>
+            </div>
+        </div>
+    </div>
+    <div class="section" id="contact">
+        <h2>Contact</h2>
+        <div class="Contact Content">
+            <div>Email:mahammaqsood@gmail.com</div>
+            <div> Phone:0345678966</div>
+        </div>
+    </div>
+    <br><br>
+    <footer>
+        "Let's build somthing great together". Open for frelance opourtunities and full time role.<br><br>
+        @2026 Maham Maqsood Student Portfolio
+    </footer>
+
+
+
+
+</body>
+
+</html>
